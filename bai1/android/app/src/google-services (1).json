@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32182663289",
+    "project_id": "bai1-thayduong",
+    "storage_bucket": "bai1-thayduong.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32182663289:android:ac55b38ed441598c16fca8",
+        "android_client_info": {
+          "package_name": "bai1.hayDuong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7sg3Q74OhuyM_J82Q4u3836ETTa4OPis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
